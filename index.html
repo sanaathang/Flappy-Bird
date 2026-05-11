@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-wrapper" aria-label="Flappy Bird game">
+        <canvas
+          id="gameCanvas"
+          width="400"
+          height="600"
+          aria-label="Flappy Bird canvas"
+        ></canvas>
+
+        <div id="hud" class="hud" aria-live="polite">
+          <p>Score: <span id="score">0</span></p>
+          <p>Best: <span id="bestScore">0</span></p>
+        </div>
+
+        <div id="startOverlay" class="overlay">
+          <div class="card">
+            <h1>Flappy Bird</h1>
+            <p>Press <strong>Space</strong> / <strong>Arrow Up</strong> or tap to flap.</p>
+            <p>Avoid pipes. Don&apos;t hit the ground.</p>
+            <button id="startButton" type="button">Start Game</button>
+          </div>
+        </div>
+
+        <div id="gameOverOverlay" class="overlay hidden">
+          <div class="card">
+            <h2>Game Over</h2>
+            <p>Your score: <span id="finalScore">0</span></p>
+            <p>Best score: <span id="finalBestScore">0</span></p>
+            <button id="restartButton" type="button">Restart</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
