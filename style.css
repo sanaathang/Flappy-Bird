@@ -1,0 +1,113 @@
+:root {
+  --bg-top: #75d2ff;
+  --bg-bottom: #d2f4ff;
+  --card-bg: rgba(255, 255, 255, 0.92);
+  --text: #1d2939;
+  --accent: #2d7ef7;
+  --border: #0f172a22;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.game-wrapper {
+  position: relative;
+  width: min(92vw, 400px);
+  aspect-ratio: 2 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid var(--border);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.18);
+  background: #9fdffb;
+}
+
+#gameCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hud {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  gap: 12px;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  font-weight: 700;
+  z-index: 10;
+}
+
+.hud p {
+  margin: 0;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(15, 23, 42, 0.3);
+  z-index: 20;
+}
+
+.hidden {
+  display: none;
+}
+
+.card {
+  width: min(90%, 320px);
+  text-align: center;
+  background: var(--card-bg);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 1rem 1.1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h1,
+.card h2 {
+  margin: 0 0 0.5rem 0;
+}
+
+.card p {
+  margin: 0.4rem 0;
+  line-height: 1.35;
+}
+
+button {
+  margin-top: 0.7rem;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.58rem 0.85rem;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.96);
+}
+
+button:active {
+  transform: translateY(1px);
+}
